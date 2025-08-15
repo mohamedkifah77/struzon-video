@@ -1,0 +1,6 @@
+Flask
+m3u8
+requests
+cachetools
+flask-cors
+gunicorn
